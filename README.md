@@ -1,10 +1,10 @@
 # Cyberpunk TCG Deck-Building AI
 
-Pick any three Legends and this AI builds a competitive deck around them, then helps you learn to play it. It
-generates hundreds of candidate decklists for the trio, plays them against a model of the real ranked meta with a
-search-based bot and a neural-network pilot, and keeps the lists that win. The best decks score about 53–57% against
-the ChoomBattler ladder mix in simulation. A browser UI lets you play the result against the AI with move hints, undo
-and a post-game review of every decision you made.
+Pick any three Legends and this AI builds a deck around them, then helps you learn to play it. It generates hundreds
+of candidate decklists for the trio, plays them against a model of the real ranked meta with a search-based bot and
+a neural-network pilot, and keeps the ones that score best. Its top decks score 53–59% against the ChoomBattler
+ladder mix in simulation. The simulator only partly predicts real results (see [Honest limits](#results)). A browser
+UI lets you play a deck against the AI with move hints, undo and a post-game review of every decision you made.
 
 > Fan project. Not affiliated with or endorsed by CD PROJEKT RED or WeirdCo. The game engine is
 > [Sorris's open-source simulator](https://github.com/Sorris/cyberpunktcg_bott_trainer) and is **not** included here;
@@ -47,9 +47,11 @@ From `results/m9/final-score.md`: each deck against the weighted ChoomBattler la
 | 4 | YYR Adam Smasher | Ladder list | 56.0% | 4.3 | 54.9% |
 | 5 | GGR Jackie / Dexter | Ladder list | 55.8% | 4.5 | 55.2% |
 | 6 | Alt Cunningham / Hanako / Jackie Welles (POOFM) | Build finalist | **55.0%** | 4.4 | – |
+| 7 | RRG Padre / Dexter | ChoomBattler list | 54.4% | 5.4 | – |
 | 8 | Adam Smasher / Dexter DeShawn / Padre | Build finalist | **54.1%** | 4.4 | – |
 | 9 | Muamar Reyes / Rogue Amendiar / V (S) | Build finalist | **53.8%** | 4.5 | – |
 | 10 | Judy Álvarez / Lucyna Kushina / Rogue Amendiar | Build finalist | **53.6%** | 4.4 | – |
+| 11 | RRG Padre | Ladder list | 53.3% | 4.7 | 58.0% |
 | 12 | Kerry Eurodyne / Lucyna Kushina / V (CE) | Build finalist | **52.8%** | 4.4 | – |
 
 The finalist decklists are in `decks-final/`. The full 32-deck table, the build summaries and the screens of all
@@ -133,8 +135,10 @@ python tools\play.py --you decks-final\top01-dexter-jackie-mf-padre.txt --bot de
 pythonw DeckBuilder.pyw                               # GUI: build, look up best known deck, play it
 ```
 
-The trained weights (`net.pt`, ~4 MB) are not committed. If available, they will be attached to a GitHub Release;
-put them at `m5/nets/round0/net.pt` or set `CPAI_NET`.
+**Trained weights are not in the repo.** The network pilots load `m5/nets/round0/net.pt` (or the file in
+`CPAI_NET`), and that file doesn't exist in a fresh clone, so they stop with a missing-file error. Download `net.pt`
+(~4 MB) from this repo's [Releases](https://github.com/PMiguelDiaz/cyberpunk-ai-portfolio/releases) page if it is
+attached there, and put it at that path. The network pilots also need the Rust module (see above).
 
 **Card art:** `tools/play.html` and `tools/replay_viewer.html` show cards as text. Official card images are neither
 included nor linked. The `ART_BASE` setting at the top of each file can point at an image source you're allowed to use.
