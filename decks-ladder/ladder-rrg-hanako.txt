@@ -1,0 +1,27 @@
+// ChoomBattler Core BO1 standard list, 30 days to 2026-11-24: 51.7% win rate, 1.5% of the field (644-602)
+// Legends
+1 Hanako Arasaka - Daughter of the Emperor
+1 V - Streetkid
+1 Adam Smasher - Ender of Legends
+
+// Main
+1 Field Operator
+2 6th Street Recruits
+1 Maelstrom Zealots
+2 Meredith Stout - Stone Cold Corpo
+2 Pepe Najarro - Working Doubles
+2 MaxTac AV
+2 Animals Wrecker
+1 Johnny Silverhand - Never Stop Fighting
+3 Yorinobu Arasaka - Steel Dragon
+1 Saul Bright - Stormrider
+3 Mantis Blades
+1 Riot Shield
+3 Satori - Sword of Saburo
+2 Detonate
+2 Industrial Assembly
+2 Peace Offering
+2 Synapse Burnout
+2 Bonnie and Clyde
+3 Memory Relapse
+3 Carnage at the Colosseum

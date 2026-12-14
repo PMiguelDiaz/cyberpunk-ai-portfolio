@@ -1,0 +1,27 @@
+# best deck: jackie-welles-mf+padre+royce~g3c5
+// Legends
+1 Jackie Welles - Mama's Favorite
+1 Padre - Man of the Cross
+1 Royce - Psycho on the Edge
+
+// Units (16)
+2 Corpo Security
+3 Pacifica Netrunner
+3 Pepe Najarro - Working Doubles
+2 MaxTac AV
+3 V - Roamer of the Badlands
+3 Johnny Silverhand - Never Stop Fighting
+
+// Gears (14)
+3 Mantis Blades
+2 Arasaka Emergency Radioport
+2 Riot Shield
+1 Sandevistan
+3 Overwatch - Panam's Gift
+3 Zetatech Berserk
+
+// Programs (10)
+2 Peace Offering
+3 Take Control
+2 Memory Relapse
+3 (Don't Fear) The Reaper

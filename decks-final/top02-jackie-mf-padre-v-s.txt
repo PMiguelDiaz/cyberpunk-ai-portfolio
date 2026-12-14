@@ -1,0 +1,32 @@
+# best deck: jackie-welles-mf+padre+v-s~g3c5
+// Legends
+1 Padre - Man of the Cross
+1 V - Streetkid
+1 Jackie Welles - Mama's Favorite
+
+// Units (14)
+1 MaxTac Squadron
+1 Swordwise Huscle
+3 Meredith Stout - Stone Cold Corpo
+1 Pepe Najarro - Working Doubles
+3 MaxTac AV
+3 Johnny Silverhand - Never Stop Fighting
+1 Minotaur
+1 Sandayu Oda - Hanako's Guardian
+
+// Gears (15)
+3 Mantis Blades
+1 Arasaka Emergency Radioport
+3 Riot Shield
+3 Satori - Sword of Saburo
+1 Sandevistan
+3 Overwatch - Panam's Gift
+1 Zetatech Berserk
+
+// Programs (11)
+2 Industrial Assembly
+1 Peace Offering
+1 Corporate Surveillance
+2 Memory Relapse
+2 Wild in the Streets
+3 (Don't Fear) The Reaper

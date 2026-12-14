@@ -1,0 +1,27 @@
+// ChoomBattler Core BO1 standard list, 30 days to 2026-11-24: 37.6% win rate, 1.6% of the field (475-788)
+// Legends
+1 River Ward - Detective on the Hunt
+1 Royce - Psycho on the Edge
+1 Rogue Amendiares - Preem Solo
+
+// Main
+3 Secondhand Bombus
+2 Augmented Negotiators
+1 La Llorona - Ghost of the Past
+1 6th Street Recruits
+2 Meredith Stout - Stone Cold Corpo
+1 MaxTac Suppression Team
+2 Rockn' Rockerboy
+1 Jackie Welles - Ride or Die Choom
+2 Johnny Silverhand - Never Stop Fighting
+2 Mandibular Upgrade
+3 Mantis Blades
+3 Adrenaline Converter
+2 Satori - Sword of Saburo
+3 Zetatech Faceplate
+2 Gorilla Arms
+2 Detonate
+1 Industrial Assembly
+2 Safety Override
+3 Live with the Aftermath
+2 Bootleg Black Sapphire Show

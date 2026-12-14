@@ -1,0 +1,27 @@
+// ChoomBattler Core BO1 standard list, 30 days to 2026-11-24: 57.9% win rate, 1.1% of the field (511-371)
+// Legends
+1 Padre - Man of the Cross
+1 Sasha Yakovleva - Won't Let You Down
+1 V - Corporate Exile
+
+// Main
+2 Corpo Security
+3 Pepe Najarro - Working Doubles
+2 Lizzy Wizzy - Delicate Weapon
+2 Maman Brigitte - Spirit of Death
+2 MaxTac AV
+2 MT0D12 Flathead
+2 Dying Night - V's Pistol
+2 NetWatch Netdriver
+1 Floor It
+1 Peace Offering
+2 Synapse Burnout
+2 Trust No One
+1 Take Control
+1 Three Mouths, One Desire
+3 Chrome Reverie
+3 Nocturne OP55 N1
+2 Pyramid Song
+2 Memory Relapse
+3 Les Élémens
+2 Towerfall

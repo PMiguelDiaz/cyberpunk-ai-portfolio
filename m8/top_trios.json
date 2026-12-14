@@ -1,0 +1,244 @@
+[
+ {
+  "rank": 3,
+  "name": "adam-smasher+muamar-reyes+viktor-vektor",
+  "pattern": "RYY",
+  "screen": 0.5007,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Muamar Reyes - El Capitán",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 4,
+  "name": "jackie-welles-mf+johnny-silverh+padre",
+  "pattern": "RGG",
+  "screen": 0.4951,
+  "legends": [
+   "Jackie Welles - Mama's Favorite",
+   "Johnny Silverhand - Rocking Renegade",
+   "Padre - Man of the Cross"
+  ]
+ },
+ {
+  "rank": 5,
+  "name": "hanako-arasaka+lucyna-kushina+sasha-yakovlev",
+  "pattern": "GBB",
+  "screen": 0.4753,
+  "legends": [
+   "Hanako Arasaka - Daughter of the Emperor",
+   "Lucyna Kushinada - Fresh Beginnings",
+   "Sasha Yakovleva - Won't Let You Down"
+  ]
+ },
+ {
+  "rank": 6,
+  "name": "adam-smasher+kerry-eurodyne+viktor-vektor",
+  "pattern": "RYY",
+  "screen": 0.4737,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Kerry Eurodyne - Axe, Attitude, Audience",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 7,
+  "name": "jackie-welles-mf+padre+rogue-amendiar",
+  "pattern": "GGY",
+  "screen": 0.4631,
+  "legends": [
+   "Jackie Welles - Mama's Favorite",
+   "Padre - Man of the Cross",
+   "Rogue Amendiares - Preem Solo"
+  ]
+ },
+ {
+  "rank": 8,
+  "name": "kerry-eurodyne+sasha-yakovlev+wakako-okada",
+  "pattern": "BBY",
+  "screen": 0.4598,
+  "legends": [
+   "Kerry Eurodyne - Axe, Attitude, Audience",
+   "Sasha Yakovleva - Won't Let You Down",
+   "Wakako Okada - Peace and Harmony"
+  ]
+ },
+ {
+  "rank": 9,
+  "name": "lucyna-kushina+muamar-reyes+v-s",
+  "pattern": "RBY",
+  "screen": 0.456,
+  "legends": [
+   "Lucyna Kushinada - Fresh Beginnings",
+   "Muamar Reyes - El Capitán",
+   "V - Streetkid"
+  ]
+ },
+ {
+  "rank": 10,
+  "name": "alt-cunningham+judy-lvarez+kerry-eurodyne",
+  "pattern": "BBY",
+  "screen": 0.4544,
+  "legends": [
+   "Alt Cunningham - Soulkiller Architect",
+   "Judy Álvarez - Braindance Maestro",
+   "Kerry Eurodyne - Axe, Attitude, Audience"
+  ]
+ },
+ {
+  "rank": 11,
+  "name": "alt-cunningham+dum-dum+lucyna-kushina",
+  "pattern": "BBY",
+  "screen": 0.4533,
+  "legends": [
+   "Alt Cunningham - Soulkiller Architect",
+   "Dum Dum - Maelstrom Triggerman",
+   "Lucyna Kushinada - Fresh Beginnings"
+  ]
+ },
+ {
+  "rank": 12,
+  "name": "lucyna-kushina+v-ce+viktor-vektor",
+  "pattern": "BBY",
+  "screen": 0.4526,
+  "legends": [
+   "Lucyna Kushinada - Fresh Beginnings",
+   "V - Corporate Exile",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 13,
+  "name": "lucyna-kushina+rogue-amendiar+wakako-okada",
+  "pattern": "BBY",
+  "screen": 0.4495,
+  "legends": [
+   "Lucyna Kushinada - Fresh Beginnings",
+   "Rogue Amendiares - Preem Solo",
+   "Wakako Okada - Peace and Harmony"
+  ]
+ },
+ {
+  "rank": 14,
+  "name": "dum-dum+lucyna-kushina+sasha-yakovlev",
+  "pattern": "BBY",
+  "screen": 0.4486,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "Lucyna Kushinada - Fresh Beginnings",
+   "Sasha Yakovleva - Won't Let You Down"
+  ]
+ },
+ {
+  "rank": 15,
+  "name": "jackie-welles-mf+panam-palmer+v-ce",
+  "pattern": "GGB",
+  "screen": 0.443,
+  "legends": [
+   "Jackie Welles - Mama's Favorite",
+   "Panam Palmer - Nomad Cavalry",
+   "V - Corporate Exile"
+  ]
+ },
+ {
+  "rank": 16,
+  "name": "goro-takemura-hu+rogue-amendiar+viktor-vektor",
+  "pattern": "GYY",
+  "screen": 0.4347,
+  "legends": [
+   "Goro Takemura - Hands Unclean",
+   "Rogue Amendiares - Preem Solo",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 17,
+  "name": "adam-smasher+rogue-amendiar+saburo-arasaka",
+  "pattern": "RGY",
+  "screen": 0.4305,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Rogue Amendiares - Preem Solo",
+   "Saburo Arasaka - Stubborn Patriarch"
+  ]
+ },
+ {
+  "rank": 18,
+  "name": "hanako-arasaka+royce+v-ce",
+  "pattern": "RGB",
+  "screen": 0.43,
+  "legends": [
+   "Hanako Arasaka - Daughter of the Emperor",
+   "Royce - Psycho on the Edge",
+   "V - Corporate Exile"
+  ]
+ },
+ {
+  "rank": 19,
+  "name": "hanako-arasaka+judy-lvarez+sasha-yakovlev",
+  "pattern": "GBB",
+  "screen": 0.4216,
+  "legends": [
+   "Hanako Arasaka - Daughter of the Emperor",
+   "Judy Álvarez - Braindance Maestro",
+   "Sasha Yakovleva - Won't Let You Down"
+  ]
+ },
+ {
+  "rank": 20,
+  "name": "goro-takemura-hu+lucyna-kushina+v-ce",
+  "pattern": "GBB",
+  "screen": 0.4165,
+  "legends": [
+   "Goro Takemura - Hands Unclean",
+   "Lucyna Kushinada - Fresh Beginnings",
+   "V - Corporate Exile"
+  ]
+ },
+ {
+  "rank": 21,
+  "name": "dum-dum+v-ce+viktor-vektor",
+  "pattern": "BYY",
+  "screen": 0.4166,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "V - Corporate Exile",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 22,
+  "name": "river-ward+rogue-amendiar+v-s",
+  "pattern": "RYY",
+  "screen": 0.4164,
+  "legends": [
+   "River Ward - Detective on the Hunt",
+   "Rogue Amendiares - Preem Solo",
+   "V - Streetkid"
+  ]
+ },
+ {
+  "rank": 23,
+  "name": "dum-dum+goro-takemura-hu+johnny-silverh",
+  "pattern": "RGY",
+  "screen": 0.415,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "Goro Takemura - Hands Unclean",
+   "Johnny Silverhand - Rocking Renegade"
+  ]
+ },
+ {
+  "rank": 24,
+  "name": "goro-takemura-hu+jackie-welles-mf+river-ward",
+  "pattern": "GGY",
+  "screen": 0.4142,
+  "legends": [
+   "Goro Takemura - Hands Unclean",
+   "Jackie Welles - Mama's Favorite",
+   "River Ward - Detective on the Hunt"
+  ]
+ }
+]

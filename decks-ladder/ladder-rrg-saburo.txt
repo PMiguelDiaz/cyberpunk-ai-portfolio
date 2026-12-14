@@ -1,0 +1,27 @@
+// ChoomBattler Core BO1 standard list, 30 days to 2026-11-24: 52.0% win rate, 7.5% of the field (2,950-2,726)
+// Legends
+1 Saburo Arasaka - Stubborn Patriarch
+1 V - Streetkid
+1 Adam Smasher - Ender of Legends
+
+// Main
+1 Field Operator
+1 6th Street Recruits
+1 Maelstrom Zealots
+2 Meredith Stout - Stone Cold Corpo
+3 Pepe Najarro - Working Doubles
+1 MaxTac AV
+2 Animals Wrecker
+1 Minotaur
+3 Yorinobu Arasaka - Steel Dragon
+3 Mantis Blades
+1 Arasaka Emergency Radioport
+2 Riot Shield
+2 Satori - Sword of Saburo
+2 Detonate
+2 Industrial Assembly
+2 Peace Offering
+2 Synapse Burnout
+3 Bonnie and Clyde
+3 Memory Relapse
+3 Carnage at the Colosseum

@@ -1,0 +1,25 @@
+// ChoomBattler Core BO1 standard list, 30 days to 2026-11-24: 53.3% win rate, 13.3% of the field (5,043-4,413)
+// Legends
+1 Alt Cunningham - Soulkiller Architect
+1 Hanako Arasaka - Daughter of the Emperor
+1 Jackie Welles - Pour One Out For Me
+
+// Main
+3 Jacked-In Voodoo Boy
+1 Valentino Street Racer
+3 Pepe Najarro - Working Doubles
+2 Lizzy Wizzy - Delicate Weapon
+2 Maman Brigitte - Spirit of Death
+1 Placide - Voodoo Sentinel
+1 Riot Shield
+2 Floor It
+3 Peace Offering
+3 Trust No One
+1 Take Control
+3 Three Mouths, One Desire
+3 Chrome Reverie
+3 Nocturne OP55 N1
+3 Pyramid Song
+1 Memory Relapse
+3 Les Élémens
+2 Towerfall

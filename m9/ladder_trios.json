@@ -1,0 +1,10 @@
+[
+ {"name": "adam-dexter-padre", "screen": 0.544, "from": "decks-extra/choom-rrg-padre-dexter.txt", "legends": ["Adam Smasher - Ender of Legends", "Dexter DeShawn - Off the Grid", "Padre - Man of the Cross"]},
+ {"name": "adam-hanako-padre", "screen": 0.567, "from": "decks-ladder/ladder-ggr-hanako.txt", "legends": ["Adam Smasher - Ender of Legends", "Hanako Arasaka - Daughter of the Emperor", "Padre - Man of the Cross"]},
+ {"name": "jackie-mf-padre-v-s", "screen": 0.476, "from": "decks-ladder/ladder-ggr-jackie.txt", "legends": ["Jackie Welles - Mama's Favorite", "Padre - Man of the Cross", "V - Streetkid"]},
+ {"name": "dexter-jackie-mf-padre", "screen": 0.539, "from": "decks-ladder/ladder-ggr-jackie-dexter.txt", "legends": ["Dexter DeShawn - Off the Grid", "Jackie Welles - Mama's Favorite", "Padre - Man of the Cross"]},
+ {"name": "adam-river-viktor", "screen": 0.561, "from": "decks-ladder/ladder-yyr-smasher.txt", "legends": ["Adam Smasher - Ender of Legends", "River Ward - Detective on the Hunt", "Viktor Vektor - Sit Down and Relax"]},
+ {"name": "lucyna-padre-wakako", "screen": 0.527, "from": "decks-m7/m8-lucyna-kushina+padre+wakako-okada.txt", "legends": ["Lucyna Kushinada - Fresh Beginnings", "Padre - Man of the Cross", "Wakako Okada - Peace and Harmony"]},
+ {"name": "padre-sasha-v-ce", "screen": 0.475, "from": "decks-ladder/ladder-bbg-padre.txt", "legends": ["Padre - Man of the Cross", "Sasha Yakovleva - Won't Let You Down", "V - Corporate Exile"]},
+ {"name": "alt-hanako-jackie-poofm", "screen": 0.512, "from": "decks-extra/bbg-tuned.txt", "legends": ["Alt Cunningham - Soulkiller Architect", "Hanako Arasaka - Daughter of the Emperor", "Jackie Welles - Pour One Out For Me"]}
+]

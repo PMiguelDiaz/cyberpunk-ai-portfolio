@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Upstream engine and Rust port (not redistributable: upstream has no license)
+cyberpunktcg_bott_trainer/
+cprust/
+patches/
+cards.json
+card_images.json
+
+# Trained weights (attach to a GitHub Release instead)
+*.pt
+*.pth
+m5/nets/
+
+# Generated data and logs
+data/
+*.jsonl
+*.npz
+p.out
+results/*
+!results/m7/
+!results/m8/
+!results/m9/
+results/m7/*
+!results/m7/round6/
+results/m7/round6/*
+!results/m7/round6/report.md
+results/m8/*
+!results/m8/builds-summary.md
+!results/m8/screen/
+results/m8/screen/*
+!results/m8/screen/summary.md
+results/m9/*
+!results/m9/builds-summary.md
+!results/m9/final-score.md
+!results/m9/ladder-score.md
+!results/m9/screen/
+results/m9/screen/*
+!results/m9/screen/summary.md
+
+# Card art / images (official art belongs to CD PROJEKT RED / WeirdCo)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# Backups and editor/OS clutter
+*.bak-*
+*.bak
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Local notes
+CLAUDE.md

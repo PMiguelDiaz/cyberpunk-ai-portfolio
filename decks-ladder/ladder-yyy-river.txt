@@ -1,0 +1,27 @@
+// ChoomBattler Core BO1 standard list, 30 days to 2026-11-24: 36.3% win rate, 3.3% of the field (948-1,662)
+// Legends
+1 Muamar Reyes - El Capitán
+1 River Ward - Detective on the Hunt
+1 Rogue Amendiares - Preem Solo
+
+// Main
+3 Secondhand Bombus
+2 Sketchy Ripper
+2 Augmented Negotiators
+1 Dexter DeShawn - One Last Chance
+1 MaxTac Suppression Team
+1 Rockn' Rockerboy
+1 Jackie Welles - Ride or Die Choom
+1 Trauma Team Operatives
+3 Adam Smasher - Metal Over Meat
+1 Kiroshi Optics
+2 Mandibular Upgrade
+3 Adrenaline Converter
+3 Zetatech Faceplate
+2 Gorilla Arms
+3 The Relic - Experimental Biochip
+1 Afterparty at Lizzie's
+2 Safety Override
+2 The Heist
+3 Live with the Aftermath
+3 Bootleg Black Sapphire Show

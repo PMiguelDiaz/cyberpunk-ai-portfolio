@@ -1,0 +1,27 @@
+// ChoomBattler Core BO1 standard list, 30 days to 2026-11-24: 54.9% win rate, 18.1% of the field (6,631-5,456)
+// Legends
+1 River Ward - Detective on the Hunt
+1 Viktor Vektor - Sit Down and Relax
+1 Adam Smasher - Ender of Legends
+
+// Main
+2 Secondhand Bombus
+2 Sketchy Ripper
+1 Dexter DeShawn - One Last Chance
+2 6th Street Recruits
+2 Meredith Stout - Stone Cold Corpo
+1 MaxTac Suppression Team
+1 Rockn' Rockerboy
+1 Heywood Ripperdoc
+3 Johnny Silverhand - Never Stop Fighting
+3 Mandibular Upgrade
+3 Mantis Blades
+3 Adrenaline Converter
+1 Arasaka Emergency Radioport
+3 Satori - Sword of Saburo
+3 Zetatech Faceplate
+1 Gorilla Arms
+1 Detonate
+1 Safety Override
+3 Live with the Aftermath
+3 Bootleg Black Sapphire Show

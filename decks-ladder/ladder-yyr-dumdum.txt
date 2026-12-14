@@ -1,0 +1,27 @@
+// ChoomBattler Core BO1 standard list, 30 days to 2026-11-24: 33.1% win rate, 1.2% of the field (338-683)
+// Legends
+1 Dum Dum - Maelstrom Triggerman
+1 River Ward - Detective on the Hunt
+1 Royce - Psycho on the Edge
+
+// Main
+2 Secondhand Bombus
+3 Sketchy Ripper
+2 Augmented Negotiators
+1 Maelstrom Goons
+2 Swordwise Huscle
+3 Meredith Stout - Stone Cold Corpo
+2 Johnny Silverhand - Never Stop Fighting
+1 Kiroshi Optics
+2 Mandibular Upgrade
+3 Mantis Blades
+3 Adrenaline Converter
+3 Satori - Sword of Saburo
+3 Zetatech Faceplate
+2 Gorilla Arms
+1 Detonate
+2 Safety Override
+1 The Heist
+1 Cyberpsychosis
+2 Live with the Aftermath
+1 Bootleg Black Sapphire Show

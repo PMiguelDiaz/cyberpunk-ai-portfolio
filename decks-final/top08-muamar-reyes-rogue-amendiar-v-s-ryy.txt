@@ -1,0 +1,28 @@
+# best deck: muamar-reyes+rogue-amendiar+v-s~g3c5
+// Legends
+1 Muamar Reyes - El Capitán
+1 Rogue Amendiares - Preem Solo
+1 V - Streetkid
+
+// Units (16)
+2 Sketchy Ripper
+2 6th Street Recruits
+3 MaxTac Suppression Team
+3 Rockn' Rockerboy
+2 Heywood Ripperdoc
+1 Jackie Welles - Ride or Die Choom
+3 Johnny Silverhand - Never Stop Fighting
+
+// Gears (21)
+3 Kiroshi Optics
+2 Mandibular Upgrade
+3 Mantis Blades
+3 Adrenaline Converter
+1 Arasaka Emergency Radioport
+2 Satori - Sword of Saburo
+3 Zetatech Faceplate
+3 Gorilla Arms
+1 The Relic - Experimental Biochip
+
+// Programs (3)
+3 Detonate

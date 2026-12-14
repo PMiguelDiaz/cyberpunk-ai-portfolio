@@ -1,0 +1,434 @@
+[
+ {
+  "rank": 25,
+  "name": "dum-dum+kerry-eurodyne+rogue-amendiar",
+  "pattern": "YYY",
+  "screen": 0.3765,
+  "games": 32,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "Kerry Eurodyne - Axe, Attitude, Audience",
+   "Rogue Amendiares - Preem Solo"
+  ]
+ },
+ {
+  "rank": 26,
+  "name": "dum-dum+kerry-eurodyne+river-ward",
+  "pattern": "YYY",
+  "screen": 0.3761,
+  "games": 32,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "Kerry Eurodyne - Axe, Attitude, Audience",
+   "River Ward - Detective on the Hunt"
+  ]
+ },
+ {
+  "rank": 27,
+  "name": "lucyna-kushina+padre+wakako-okada",
+  "pattern": "GBB",
+  "screen": 0.4099,
+  "games": 320,
+  "legends": [
+   "Lucyna Kushinada - Fresh Beginnings",
+   "Padre - Man of the Cross",
+   "Wakako Okada - Peace and Harmony"
+  ]
+ },
+ {
+  "rank": 28,
+  "name": "kerry-eurodyne+rogue-amendiar+wakako-okada",
+  "pattern": "BYY",
+  "screen": 0.4089,
+  "games": 320,
+  "legends": [
+   "Kerry Eurodyne - Axe, Attitude, Audience",
+   "Rogue Amendiares - Preem Solo",
+   "Wakako Okada - Peace and Harmony"
+  ]
+ },
+ {
+  "rank": 29,
+  "name": "dexter-deshawn+river-ward+v-s",
+  "pattern": "RRY",
+  "screen": 0.3957,
+  "games": 80,
+  "legends": [
+   "Dexter DeShawn - Off the Grid",
+   "River Ward - Detective on the Hunt",
+   "V - Streetkid"
+  ]
+ },
+ {
+  "rank": 30,
+  "name": "kerry-eurodyne+v-ce+viktor-vektor",
+  "pattern": "BYY",
+  "screen": 0.4069,
+  "games": 320,
+  "legends": [
+   "Kerry Eurodyne - Axe, Attitude, Audience",
+   "V - Corporate Exile",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 31,
+  "name": "jackie-welles-mf+rogue-amendiar+viktor-vektor",
+  "pattern": "GYY",
+  "screen": 0.406,
+  "games": 320,
+  "legends": [
+   "Jackie Welles - Mama's Favorite",
+   "Rogue Amendiares - Preem Solo",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 32,
+  "name": "adam-smasher+river-ward+yorinobu-arasa",
+  "pattern": "RRY",
+  "screen": 0.4059,
+  "games": 320,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "River Ward - Detective on the Hunt",
+   "Yorinobu Arasaka - Embracing Destruction"
+  ]
+ },
+ {
+  "rank": 33,
+  "name": "adam-smasher+rogue-amendiar+royce",
+  "pattern": "RRY",
+  "screen": 0.3925,
+  "games": 80,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Rogue Amendiares - Preem Solo",
+   "Royce - Psycho on the Edge"
+  ]
+ },
+ {
+  "rank": 34,
+  "name": "dexter-deshawn+rogue-amendiar+viktor-vektor",
+  "pattern": "RYY",
+  "screen": 0.4048,
+  "games": 320,
+  "legends": [
+   "Dexter DeShawn - Off the Grid",
+   "Rogue Amendiares - Preem Solo",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 35,
+  "name": "river-ward+rogue-amendiar+viktor-vektor",
+  "pattern": "YYY",
+  "screen": 0.3637,
+  "games": 32,
+  "legends": [
+   "River Ward - Detective on the Hunt",
+   "Rogue Amendiares - Preem Solo",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 36,
+  "name": "muamar-reyes+royce+viktor-vektor",
+  "pattern": "RYY",
+  "screen": 0.3906,
+  "games": 80,
+  "legends": [
+   "Muamar Reyes - El Capitán",
+   "Royce - Psycho on the Edge",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 37,
+  "name": "dexter-deshawn+saburo-arasaka+viktor-vektor",
+  "pattern": "RGY",
+  "screen": 0.4039,
+  "games": 320,
+  "legends": [
+   "Dexter DeShawn - Off the Grid",
+   "Saburo Arasaka - Stubborn Patriarch",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 38,
+  "name": "adam-smasher+johnny-silverh+rogue-amendiar",
+  "pattern": "RRY",
+  "screen": 0.3896,
+  "games": 80,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Johnny Silverhand - Rocking Renegade",
+   "Rogue Amendiares - Preem Solo"
+  ]
+ },
+ {
+  "rank": 39,
+  "name": "dum-dum+royce+v-s",
+  "pattern": "RRY",
+  "screen": 0.3893,
+  "games": 80,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "Royce - Psycho on the Edge",
+   "V - Streetkid"
+  ]
+ },
+ {
+  "rank": 40,
+  "name": "dum-dum+river-ward+royce",
+  "pattern": "RYY",
+  "screen": 0.3891,
+  "games": 80,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "River Ward - Detective on the Hunt",
+   "Royce - Psycho on the Edge"
+  ]
+ },
+ {
+  "rank": 41,
+  "name": "judy-lvarez+lucyna-kushina+saburo-arasaka",
+  "pattern": "GBB",
+  "screen": 0.4029,
+  "games": 320,
+  "legends": [
+   "Judy Álvarez - Braindance Maestro",
+   "Lucyna Kushinada - Fresh Beginnings",
+   "Saburo Arasaka - Stubborn Patriarch"
+  ]
+ },
+ {
+  "rank": 42,
+  "name": "adam-smasher+river-ward+rogue-amendiar",
+  "pattern": "RYY",
+  "screen": 0.3885,
+  "games": 80,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "River Ward - Detective on the Hunt",
+   "Rogue Amendiares - Preem Solo"
+  ]
+ },
+ {
+  "rank": 43,
+  "name": "adam-smasher+muamar-reyes+river-ward",
+  "pattern": "RYY",
+  "screen": 0.388,
+  "games": 80,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Muamar Reyes - El Capitán",
+   "River Ward - Detective on the Hunt"
+  ]
+ },
+ {
+  "rank": 44,
+  "name": "alt-cunningham+jackie-welles-mf+saburo-arasaka",
+  "pattern": "GGB",
+  "screen": 0.4019,
+  "games": 320,
+  "legends": [
+   "Alt Cunningham - Soulkiller Architect",
+   "Jackie Welles - Mama's Favorite",
+   "Saburo Arasaka - Stubborn Patriarch"
+  ]
+ },
+ {
+  "rank": 45,
+  "name": "goro-takemura-hu+rogue-amendiar+royce",
+  "pattern": "RGY",
+  "screen": 0.4007,
+  "games": 320,
+  "legends": [
+   "Goro Takemura - Hands Unclean",
+   "Rogue Amendiares - Preem Solo",
+   "Royce - Psycho on the Edge"
+  ]
+ },
+ {
+  "rank": 46,
+  "name": "adam-smasher+river-ward+viktor-vektor",
+  "pattern": "RYY",
+  "screen": 0.3859,
+  "games": 80,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "River Ward - Detective on the Hunt",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 47,
+  "name": "rogue-amendiar+viktor-vektor+yorinobu-arasa",
+  "pattern": "RYY",
+  "screen": 0.3858,
+  "games": 80,
+  "legends": [
+   "Rogue Amendiares - Preem Solo",
+   "Viktor Vektor - Sit Down and Relax",
+   "Yorinobu Arasaka - Embracing Destruction"
+  ]
+ },
+ {
+  "rank": 48,
+  "name": "judy-lvarez+panam-palmer+v-ce",
+  "pattern": "GBB",
+  "screen": 0.3998,
+  "games": 320,
+  "legends": [
+   "Judy Álvarez - Braindance Maestro",
+   "Panam Palmer - Nomad Cavalry",
+   "V - Corporate Exile"
+  ]
+ },
+ {
+  "rank": 49,
+  "name": "goro-takemura-hu+jackie-welles-mf+viktor-vektor",
+  "pattern": "GGY",
+  "screen": 0.3981,
+  "games": 320,
+  "legends": [
+   "Goro Takemura - Hands Unclean",
+   "Jackie Welles - Mama's Favorite",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 50,
+  "name": "dum-dum+royce+viktor-vektor",
+  "pattern": "RYY",
+  "screen": 0.3835,
+  "games": 80,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "Royce - Psycho on the Edge",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 51,
+  "name": "adam-smasher+dexter-deshawn+rogue-amendiar",
+  "pattern": "RRY",
+  "screen": 0.3833,
+  "games": 80,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Dexter DeShawn - Off the Grid",
+   "Rogue Amendiares - Preem Solo"
+  ]
+ },
+ {
+  "rank": 52,
+  "name": "adam-smasher+goro-takemura-vb+royce",
+  "pattern": "RRG",
+  "screen": 0.3976,
+  "games": 320,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Goro Takemura - Vengeful Bodyguard",
+   "Royce - Psycho on the Edge"
+  ]
+ },
+ {
+  "rank": 53,
+  "name": "adam-smasher+alt-cunningham+saburo-arasaka",
+  "pattern": "RGB",
+  "screen": 0.3967,
+  "games": 320,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Alt Cunningham - Soulkiller Architect",
+   "Saburo Arasaka - Stubborn Patriarch"
+  ]
+ },
+ {
+  "rank": 54,
+  "name": "dum-dum+muamar-reyes+river-ward",
+  "pattern": "YYY",
+  "screen": 0.382,
+  "games": 80,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "Muamar Reyes - El Capitán",
+   "River Ward - Detective on the Hunt"
+  ]
+ },
+ {
+  "rank": 55,
+  "name": "dum-dum+johnny-silverh+viktor-vektor",
+  "pattern": "RYY",
+  "screen": 0.3817,
+  "games": 80,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "Johnny Silverhand - Rocking Renegade",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ },
+ {
+  "rank": 56,
+  "name": "dexter-deshawn+panam-palmer+royce",
+  "pattern": "RRG",
+  "screen": 0.3965,
+  "games": 320,
+  "legends": [
+   "Dexter DeShawn - Off the Grid",
+   "Panam Palmer - Nomad Cavalry",
+   "Royce - Psycho on the Edge"
+  ]
+ },
+ {
+  "rank": 57,
+  "name": "adam-smasher+river-ward+v-s",
+  "pattern": "RRY",
+  "screen": 0.3805,
+  "games": 80,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "River Ward - Detective on the Hunt",
+   "V - Streetkid"
+  ]
+ },
+ {
+  "rank": 58,
+  "name": "goro-takemura-hu+padre+saburo-arasaka",
+  "pattern": "GGG",
+  "screen": 0.3499,
+  "games": 32,
+  "legends": [
+   "Goro Takemura - Hands Unclean",
+   "Padre - Man of the Cross",
+   "Saburo Arasaka - Stubborn Patriarch"
+  ]
+ },
+ {
+  "rank": 59,
+  "name": "alt-cunningham+judy-lvarez+saburo-arasaka",
+  "pattern": "GBB",
+  "screen": 0.3948,
+  "games": 320,
+  "legends": [
+   "Alt Cunningham - Soulkiller Architect",
+   "Judy Álvarez - Braindance Maestro",
+   "Saburo Arasaka - Stubborn Patriarch"
+  ]
+ },
+ {
+  "rank": 60,
+  "name": "jackie-welles-poofm+v-s+viktor-vektor",
+  "pattern": "RBY",
+  "screen": 0.3946,
+  "games": 320,
+  "legends": [
+   "Jackie Welles - Pour One Out For Me",
+   "V - Streetkid",
+   "Viktor Vektor - Sit Down and Relax"
+  ]
+ }
+]

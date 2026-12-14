@@ -1,0 +1,362 @@
+[
+ {
+  "rank": 1,
+  "name": "muamar-reyes-rogue-amendiar-v-s-ryy",
+  "pattern": "RYY",
+  "screen": 0.5443,
+  "legends": [
+   "Muamar Reyes - El Capitán",
+   "Rogue Amendiares - Preem Solo",
+   "V - Streetkid"
+  ],
+  "from": "results/m9/screen/colors-RYY/candidates/muamar-reyes+rogue-amendiar+v-s~gear1.txt"
+ },
+ {
+  "rank": 2,
+  "name": "kerry-eurodyne-lucyna-kushina-v-ce-bby",
+  "pattern": "BBY",
+  "screen": 0.5391,
+  "legends": [
+   "Kerry Eurodyne - Axe, Attitude, Audience",
+   "Lucyna Kushinada - Fresh Beginnings",
+   "V - Corporate Exile"
+  ],
+  "from": "results/m9/screen/colors-BBY/candidates/kerry-eurodyne+lucyna-kushina+v-ce~control1.txt"
+ },
+ {
+  "rank": 3,
+  "name": "lucyna-kushina-sasha-yakovlev-yorinobu-arasa-rbb",
+  "pattern": "RBB",
+  "screen": 0.5381,
+  "legends": [
+   "Lucyna Kushinada - Fresh Beginnings",
+   "Sasha Yakovleva - Won't Let You Down",
+   "Yorinobu Arasaka - Embracing Destruction"
+  ],
+  "from": "results/m9/screen/colors-RBB/candidates/lucyna-kushina+sasha-yakovlev+yorinobu-arasa~midrange1.txt"
+ },
+ {
+  "rank": 4,
+  "name": "adam-smasher-dum-dum-yorinobu-arasa-rry",
+  "pattern": "RRY",
+  "screen": 0.5374,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Dum Dum - Maelstrom Triggerman",
+   "Yorinobu Arasaka - Embracing Destruction"
+  ],
+  "from": "results/m9/screen/colors-RRY/candidates/adam-smasher+dum-dum+yorinobu-arasa~aggro0.txt"
+ },
+ {
+  "rank": 5,
+  "name": "sasha-yakovlev-v-ce-viktor-vektor-bby",
+  "pattern": "BBY",
+  "screen": 0.5123,
+  "legends": [
+   "Sasha Yakovleva - Won't Let You Down",
+   "V - Corporate Exile",
+   "Viktor Vektor - Sit Down and Relax"
+  ],
+  "from": "results/m9/screen/colors-BBY/candidates/sasha-yakovlev+v-ce+viktor-vektor~midrange0.txt"
+ },
+ {
+  "rank": 6,
+  "name": "jackie-welles-mf-padre-royce-rgg",
+  "pattern": "RGG",
+  "screen": 0.5095,
+  "legends": [
+   "Jackie Welles - Mama's Favorite",
+   "Padre - Man of the Cross",
+   "Royce - Psycho on the Edge"
+  ],
+  "from": "results/m9/screen/colors-RGG/candidates/jackie-welles-mf+padre+royce~engine0.txt"
+ },
+ {
+  "rank": 7,
+  "name": "dum-dum-jackie-welles-mf-v-s-rgy",
+  "pattern": "RGY",
+  "screen": 0.5022,
+  "legends": [
+   "Dum Dum - Maelstrom Triggerman",
+   "Jackie Welles - Mama's Favorite",
+   "V - Streetkid"
+  ],
+  "from": "results/m9/screen/colors-RGY/candidates/dum-dum+jackie-welles-mf+v-s~engine0.txt"
+ },
+ {
+  "rank": 8,
+  "name": "adam-smasher-dexter-deshawn-wakako-okada-rrb",
+  "pattern": "RRB",
+  "screen": 0.5,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Dexter DeShawn - Off the Grid",
+   "Wakako Okada - Peace and Harmony"
+  ],
+  "from": "results/m9/screen/colors-RRB/candidates/adam-smasher+dexter-deshawn+wakako-okada~midrange0.txt"
+ },
+ {
+  "rank": 9,
+  "name": "adam-smasher-muamar-reyes-viktor-vektor-ryy",
+  "pattern": "RYY",
+  "screen": 0.4968,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Muamar Reyes - El Capitán",
+   "Viktor Vektor - Sit Down and Relax"
+  ],
+  "from": "results/m9/screen/colors-RYY/candidates/adam-smasher+muamar-reyes+viktor-vektor~gear0.txt"
+ },
+ {
+  "rank": 10,
+  "name": "adam-smasher-dum-dum-royce-rry",
+  "pattern": "RRY",
+  "screen": 0.4932,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Dum Dum - Maelstrom Triggerman",
+   "Royce - Psycho on the Edge"
+  ],
+  "from": "results/m9/screen/colors-RRY/candidates/adam-smasher+dum-dum+royce~engine0.txt"
+ },
+ {
+  "rank": 11,
+  "name": "adam-smasher-rogue-amendiar-v-s-rry",
+  "pattern": "RRY",
+  "screen": 0.4917,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Rogue Amendiares - Preem Solo",
+   "V - Streetkid"
+  ],
+  "from": "results/m9/screen/colors-RRY/candidates/adam-smasher+rogue-amendiar+v-s~midrange0.txt"
+ },
+ {
+  "rank": 12,
+  "name": "judy-lvarez-muamar-reyes-viktor-vektor-byy",
+  "pattern": "BYY",
+  "screen": 0.4913,
+  "legends": [
+   "Judy Álvarez - Braindance Maestro",
+   "Muamar Reyes - El Capitán",
+   "Viktor Vektor - Sit Down and Relax"
+  ],
+  "from": "results/m9/screen/colors-BYY/candidates/judy-lvarez+muamar-reyes+viktor-vektor~gear0.txt"
+ },
+ {
+  "rank": 13,
+  "name": "judy-lvarez-royce-viktor-vektor-rby",
+  "pattern": "RBY",
+  "screen": 0.488,
+  "legends": [
+   "Judy Álvarez - Braindance Maestro",
+   "Royce - Psycho on the Edge",
+   "Viktor Vektor - Sit Down and Relax"
+  ],
+  "from": "results/m9/screen/colors-RBY/candidates/judy-lvarez+royce+viktor-vektor~gear0.txt"
+ },
+ {
+  "rank": 14,
+  "name": "goro-takemura-hu-jackie-welles-mf-river-ward-ggy",
+  "pattern": "GGY",
+  "screen": 0.4861,
+  "legends": [
+   "Goro Takemura - Hands Unclean",
+   "Jackie Welles - Mama's Favorite",
+   "River Ward - Detective on the Hunt"
+  ],
+  "from": "results/m9/screen/colors-GGY/candidates/goro-takemura-hu+jackie-welles-mf+river-ward~gear0.txt"
+ },
+ {
+  "rank": 15,
+  "name": "goro-takemura-vb-padre-wakako-okada-ggb",
+  "pattern": "GGB",
+  "screen": 0.4849,
+  "legends": [
+   "Goro Takemura - Vengeful Bodyguard",
+   "Padre - Man of the Cross",
+   "Wakako Okada - Peace and Harmony"
+  ],
+  "from": "results/m9/screen/colors-GGB/candidates/goro-takemura-vb+padre+wakako-okada~engine0.txt"
+ },
+ {
+  "rank": 16,
+  "name": "adam-smasher-dexter-deshawn-johnny-silverh-rrr",
+  "pattern": "RRR",
+  "screen": 0.4829,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Dexter DeShawn - Off the Grid",
+   "Johnny Silverhand - Rocking Renegade"
+  ],
+  "from": "results/m9/screen/colors-RRR/candidates/adam-smasher+dexter-deshawn+johnny-silverh~midrange1.txt"
+ },
+ {
+  "rank": 17,
+  "name": "goro-takemura-hu-sasha-yakovlev-v-ce-gbb",
+  "pattern": "GBB",
+  "screen": 0.4827,
+  "legends": [
+   "Goro Takemura - Hands Unclean",
+   "Sasha Yakovleva - Won't Let You Down",
+   "V - Corporate Exile"
+  ],
+  "from": "results/m9/screen/colors-GBB/candidates/goro-takemura-hu+sasha-yakovlev+v-ce~engine0.txt"
+ },
+ {
+  "rank": 18,
+  "name": "hanako-arasaka-royce-v-ce-rgb",
+  "pattern": "RGB",
+  "screen": 0.4806,
+  "legends": [
+   "Hanako Arasaka - Daughter of the Emperor",
+   "Royce - Psycho on the Edge",
+   "V - Corporate Exile"
+  ],
+  "from": "results/m9/screen/colors-RGB/candidates/hanako-arasaka+royce+v-ce~gear1.txt"
+ },
+ {
+  "rank": 19,
+  "name": "goro-takemura-hu-jackie-welles-mf-royce-rgg",
+  "pattern": "RGG",
+  "screen": 0.4805,
+  "legends": [
+   "Goro Takemura - Hands Unclean",
+   "Jackie Welles - Mama's Favorite",
+   "Royce - Psycho on the Edge"
+  ],
+  "from": "results/m9/screen/colors-RGG/candidates/goro-takemura-hu+jackie-welles-mf+royce~engine0.txt"
+ },
+ {
+  "rank": 20,
+  "name": "jackie-welles-mf-muamar-reyes-yorinobu-arasa-rgy",
+  "pattern": "RGY",
+  "screen": 0.479,
+  "legends": [
+   "Jackie Welles - Mama's Favorite",
+   "Muamar Reyes - El Capitán",
+   "Yorinobu Arasaka - Embracing Destruction"
+  ],
+  "from": "results/m9/screen/colors-RGY/candidates/jackie-welles-mf+muamar-reyes+yorinobu-arasa~gear1.txt"
+ },
+ {
+  "rank": 21,
+  "name": "johnny-silverh-rogue-amendiar-saburo-arasaka-rgy",
+  "pattern": "RGY",
+  "screen": 0.4772,
+  "legends": [
+   "Johnny Silverhand - Rocking Renegade",
+   "Rogue Amendiares - Preem Solo",
+   "Saburo Arasaka - Stubborn Patriarch"
+  ],
+  "from": "results/m9/screen/colors-RGY/candidates/johnny-silverh+rogue-amendiar+saburo-arasaka~midrange0.txt"
+ },
+ {
+  "rank": 22,
+  "name": "adam-smasher-judy-lvarez-sasha-yakovlev-rbb",
+  "pattern": "RBB",
+  "screen": 0.4744,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Judy Álvarez - Braindance Maestro",
+   "Sasha Yakovleva - Won't Let You Down"
+  ],
+  "from": "results/m9/screen/colors-RBB/candidates/adam-smasher+judy-lvarez+sasha-yakovlev~engine0.txt"
+ },
+ {
+  "rank": 23,
+  "name": "evelyn-parker-muamar-reyes-viktor-vektor-byy",
+  "pattern": "BYY",
+  "screen": 0.4731,
+  "legends": [
+   "Evelyn Parker - Beautiful Enigma",
+   "Muamar Reyes - El Capitán",
+   "Viktor Vektor - Sit Down and Relax"
+  ],
+  "from": "results/m9/screen/colors-BYY/candidates/evelyn-parker+muamar-reyes+viktor-vektor~engine1.txt"
+ },
+ {
+  "rank": 24,
+  "name": "muamar-reyes-rogue-amendiar-yorinobu-arasa-ryy",
+  "pattern": "RYY",
+  "screen": 0.4701,
+  "legends": [
+   "Muamar Reyes - El Capitán",
+   "Rogue Amendiares - Preem Solo",
+   "Yorinobu Arasaka - Embracing Destruction"
+  ],
+  "from": "results/m9/screen/colors-RYY/candidates/muamar-reyes+rogue-amendiar+yorinobu-arasa~aggro0.txt"
+ },
+ {
+  "rank": 25,
+  "name": "hanako-arasaka-jackie-welles-mf-yorinobu-arasa-rgg",
+  "pattern": "RGG",
+  "screen": 0.4719,
+  "legends": [
+   "Hanako Arasaka - Daughter of the Emperor",
+   "Jackie Welles - Mama's Favorite",
+   "Yorinobu Arasaka - Embracing Destruction"
+  ],
+  "from": "results/m9/screen/colors-RGG/candidates/hanako-arasaka+jackie-welles-mf+yorinobu-arasa~gear0.txt"
+ },
+ {
+  "rank": 26,
+  "name": "judy-lvarez-lucyna-kushina-rogue-amendiar-bby",
+  "pattern": "BBY",
+  "screen": 0.4713,
+  "legends": [
+   "Judy Álvarez - Braindance Maestro",
+   "Lucyna Kushinada - Fresh Beginnings",
+   "Rogue Amendiares - Preem Solo"
+  ],
+  "from": "results/m9/screen/colors-BBY/candidates/judy-lvarez+lucyna-kushina+rogue-amendiar~engine1.txt"
+ },
+ {
+  "rank": 27,
+  "name": "johnny-silverh-panam-palmer-v-ce-rgb",
+  "pattern": "RGB",
+  "screen": 0.4698,
+  "legends": [
+   "Johnny Silverhand - Rocking Renegade",
+   "Panam Palmer - Nomad Cavalry",
+   "V - Corporate Exile"
+  ],
+  "from": "results/m9/screen/colors-RGB/candidates/johnny-silverh+panam-palmer+v-ce~engine0.txt"
+ },
+ {
+  "rank": 28,
+  "name": "johnny-silverh-kerry-eurodyne-viktor-vektor-ryy",
+  "pattern": "RYY",
+  "screen": 0.4681,
+  "legends": [
+   "Johnny Silverhand - Rocking Renegade",
+   "Kerry Eurodyne - Axe, Attitude, Audience",
+   "Viktor Vektor - Sit Down and Relax"
+  ],
+  "from": "results/m9/screen/colors-RYY/candidates/johnny-silverh+kerry-eurodyne+viktor-vektor~engine0.txt"
+ },
+ {
+  "rank": 29,
+  "name": "jackie-welles-mf-kerry-eurodyne-muamar-reyes-gyy",
+  "pattern": "GYY",
+  "screen": 0.4678,
+  "legends": [
+   "Jackie Welles - Mama's Favorite",
+   "Kerry Eurodyne - Axe, Attitude, Audience",
+   "Muamar Reyes - El Capitán"
+  ],
+  "from": "results/m9/screen/colors-GYY/candidates/jackie-welles-mf+kerry-eurodyne+muamar-reyes~midrange0.txt"
+ },
+ {
+  "rank": 30,
+  "name": "adam-smasher-lucyna-kushina-river-ward-rby",
+  "pattern": "RBY",
+  "screen": 0.4675,
+  "legends": [
+   "Adam Smasher - Ender of Legends",
+   "Lucyna Kushinada - Fresh Beginnings",
+   "River Ward - Detective on the Hunt"
+  ],
+  "from": "results/m9/screen/colors-RBY/candidates/adam-smasher+lucyna-kushina+river-ward~engine0.txt"
+ }
+]
